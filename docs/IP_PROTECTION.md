@@ -1,0 +1,2 @@
+# IP Protection
+TenderFlow source code, workflows, UX, documentation, product concepts, and derivative materials are proprietary. Protect through private repositories, branch protection, access reviews, contributor IP assignment, NDAs, dependency license scanning, secrets scanning, release signing, code obfuscation where appropriate, trademark review, and contractual restrictions. Do not copy third-party proprietary systems. Legal counsel must review ownership, licensing, privacy, and commercial terms before launch.
